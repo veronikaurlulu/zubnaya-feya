@@ -731,3 +731,20 @@ body {
         font-size: 0.9rem;
     }
 }
+.footer__nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px 24px;
+    margin: 20px 0;
+}
+
+.footer__nav a {
+    color: inherit;
+    text-decoration: none;
+    opacity: 0.85;
+}
+
+.footer__nav a:hover {
+    opacity: 1;
+    text-decoration: underline;
+}
